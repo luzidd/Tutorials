@@ -1,6 +1,6 @@
 # Tutorials
 
-This repo contains tutorlias on multiple technologies.
+This repo contains tutorials on multiple technologies.
 
 ## Content
 
